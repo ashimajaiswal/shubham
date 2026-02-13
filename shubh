@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Happy Valentine ❤️</title>
+<style>
+body {
+  background: linear-gradient(to right, #ffccd5, #fff0f3);
+  text-align: center;
+  font-family: 'Comic Sans MS', cursive;
+  padding: 50px;
+}
+
+h1 {
+  color: #ff4d6d;
+  font-size: 40px;
+}
+
+.heart {
+  font-size: 50px;
+  animation: heartbeat 1s infinite;
+}
+
+@keyframes heartbeat {
+  0% { transform: scale(1); }
+  50% { transform: scale(1.2); }
+  100% { transform: scale(1); }
+}
+
+button {
+  background-color: #ff4d6d;
+  color: white;
+  padding: 10px 20px;
+  border: none;
+  border-radius: 20px;
+  font-size: 18px;
+  cursor: pointer;
+}
+
+button:hover {
+  background-color: #e63946;
+}
+</style>
+</head>
+
+<body>
+
+<h1>Happy Valentine's Day 💖</h1>
+<p>To the most special person in my life 🥰</p>
+
+<div class="heart">❤️</div>
+
+<h2>Why I Love You</h2>
+<p>• You make my world brighter 🌎</p>
+<p>• You handle my mood swings 😌</p>
+<p>• You are my comfort person 🤍</p>
+
+<br>
+
+<button onclick="showMessage()">Click for Surprise 🎁</button>
+
+<p id="surprise" style="margin-top:20px; font-size:20px;"></p>
+
+<script>
+function showMessage() {
+  document.getElementById("surprise").innerHTML = 
+  "Forever yours ❤️ Happy Valentine’s Day Baby 🥺💞";
+}
+</script>
+
+</body>
+</html>
